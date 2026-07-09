@@ -1,0 +1,922 @@
+{
+  "mapping-collection": {
+    "uuid": "019d6bd4-6173-771d-8883-6adb50848398",
+    "metadata": {
+      "last-modified": "2026-04-04T12:32:34.055732Z",
+      "title": "IM8 to OpenStack Mapping",
+      "oscal-version": "1.2.0"
+    },
+    "mappings": {
+      "maps": [
+        {
+          "sources": [
+            {
+              "type": "control",
+              "id-ref": "ac-1"
+            }
+          ],
+          "relationship": "superset-of",
+          "targets": [
+            {
+              "type": "control",
+              "id-ref": "IAM-04"
+            }
+          ],
+          "uuid": "8f6ac865-b05c-4a76-9cef-c3e0c345374d",
+          "remarks": "Role Assignment &\r\nLeast-Privilege Review — FAIL"
+        },
+        {
+          "sources": [
+            {
+              "type": "control",
+              "id-ref": "ac-2"
+            }
+          ],
+          "relationship": "equal-to",
+          "targets": [
+            {
+              "type": "control",
+              "id-ref": "IAM-02"
+            }
+          ],
+          "uuid": "e7dfd671-9344-4f16-9d7e-a64dd9de338a",
+          "remarks": "Multi-Factor\r\nAuthentication Enforcement — FAIL"
+        },
+        {
+          "sources": [
+            {
+              "type": "control",
+              "id-ref": "ac-4"
+            }
+          ],
+          "relationship": "equal-to",
+          "targets": [
+            {
+              "type": "control",
+              "id-ref": "IAM-04"
+            }
+          ],
+          "uuid": "fc2b3b19-6d3e-4202-ac71-60afa9bf4695",
+          "remarks": "Role Assignment &\r\nLeast-Privilege Review — FAIL"
+        },
+        {
+          "sources": [
+            {
+              "type": "control",
+              "id-ref": "ac-4"
+            }
+          ],
+          "relationship": "equal-to",
+          "targets": [
+            {
+              "type": "control",
+              "id-ref": "IAM-12"
+            }
+          ],
+          "uuid": "de83e59f-f5e0-4402-8086-ca77c164d3b1",
+          "remarks": "Group & Project\r\nGovernance — PASS"
+        },
+        {
+          "sources": [
+            {
+              "type": "control",
+              "id-ref": "ac-6"
+            }
+          ],
+          "relationship": "equal-to",
+          "targets": [
+            {
+              "type": "control",
+              "id-ref": "IAM-06"
+            }
+          ],
+          "uuid": "399d6761-4ee8-46e1-a3be-a302c8738572",
+          "remarks": "Default & Service\r\nAccount Hardening — FAIL"
+        },
+        {
+          "sources": [
+            {
+              "type": "control",
+              "id-ref": "ac-8"
+            }
+          ],
+          "relationship": "equal-to",
+          "targets": [
+            {
+              "type": "control",
+              "id-ref": "IAM-12"
+            }
+          ],
+          "uuid": "46f1e7c2-baf3-49ce-af24-84b257cb3b9b",
+          "remarks": "Group & Project\r\nGovernance — PASS"
+        },
+        {
+          "sources": [
+            {
+              "type": "control",
+              "id-ref": "ac-10"
+            }
+          ],
+          "relationship": "equal-to",
+          "targets": [
+            {
+              "type": "control",
+              "id-ref": "IAM-09"
+            }
+          ],
+          "uuid": "a0035dd6-e765-4236-9c7d-dd5b0b5987f6",
+          "remarks": "Service Catalog\r\nExposure Control — PASS"
+        },
+        {
+          "sources": [
+            {
+              "type": "control",
+              "id-ref": "ac-10"
+            }
+          ],
+          "relationship": "equal-to",
+          "targets": [
+            {
+              "type": "control",
+              "id-ref": "IAM-12"
+            }
+          ],
+          "uuid": "571a55a8-2c84-4115-90cd-2d8ffa333cdb",
+          "remarks": "Group & Project\r\nGovernance — PASS"
+        },
+        {
+          "sources": [
+            {
+              "type": "control",
+              "id-ref": "ac-10"
+            }
+          ],
+          "relationship": "equal-to",
+          "targets": [
+            {
+              "type": "control",
+              "id-ref": "NET-07"
+            }
+          ],
+          "uuid": "c6e48f91-e76c-43aa-98db-2aa066811c78",
+          "remarks": "RBAC Cross-Tenant\r\nAccess Policies — PASS"
+        },
+        {
+          "sources": [
+            {
+              "type": "control",
+              "id-ref": "ac-13"
+            }
+          ],
+          "relationship": "equal-to",
+          "targets": [
+            {
+              "type": "control",
+              "id-ref": "IAM-03"
+            }
+          ],
+          "uuid": "034474f8-9a2e-458d-983a-6b3fa9e3d00b",
+          "remarks": "Password\r\nExpiration & Rotation Policy — PASS"
+        },
+        {
+          "sources": [
+            {
+              "type": "control",
+              "id-ref": "ac-13"
+            }
+          ],
+          "relationship": "equal-to",
+          "targets": [
+            {
+              "type": "control",
+              "id-ref": "IAM-11"
+            }
+          ],
+          "uuid": "c3841266-9d0d-4763-8f41-5da3acea3312",
+          "remarks": "Domain Password\r\nPolicy Configuration — FAIL"
+        },
+        {
+          "sources": [
+            {
+              "type": "control",
+              "id-ref": "ac-14"
+            }
+          ],
+          "relationship": "equal-to",
+          "targets": [
+            {
+              "type": "control",
+              "id-ref": "IAM-01"
+            }
+          ],
+          "uuid": "04983334-208c-4cef-b85c-a7871f4d582a",
+          "remarks": "Account & User\r\nInventory — PASS"
+        },
+        {
+          "sources": [
+            {
+              "type": "control",
+              "id-ref": "ac-14"
+            }
+          ],
+          "relationship": "equal-to",
+          "targets": [
+            {
+              "type": "control",
+              "id-ref": "IAM-05"
+            }
+          ],
+          "uuid": "d99686f2-e21e-48f5-aeb0-055c85c05c75",
+          "remarks": "Privileged /\r\nAdmin Account Enumeration — PASS"
+        },
+        {
+          "sources": [
+            {
+              "type": "control",
+              "id-ref": "as-5"
+            }
+          ],
+          "relationship": "equal-to",
+          "targets": [
+            {
+              "type": "control",
+              "id-ref": "IAM-03"
+            }
+          ],
+          "uuid": "3f491bfc-eaa2-4679-8f05-6d0726ff5a1c",
+          "remarks": "Password\r\nExpiration & Rotation Policy — PASS"
+        },
+        {
+          "sources": [
+            {
+              "type": "control",
+              "id-ref": "as-5"
+            }
+          ],
+          "relationship": "equal-to",
+          "targets": [
+            {
+              "type": "control",
+              "id-ref": "IAM-11"
+            }
+          ],
+          "uuid": "5c3306ea-03af-467e-9343-7978882565aa",
+          "remarks": "Domain Password\r\nPolicy Configuration — FAIL"
+        },
+        {
+          "sources": [
+            {
+              "type": "control",
+              "id-ref": "ck-3"
+            }
+          ],
+          "relationship": "equal-to",
+          "targets": [
+            {
+              "type": "control",
+              "id-ref": "CMP-02"
+            }
+          ],
+          "uuid": "cec78d3c-8668-434b-9856-93b103028f31",
+          "remarks": "Instance Keypair\r\nAssignment — FAIL"
+        },
+        {
+          "sources": [
+            {
+              "type": "control",
+              "id-ref": "dc-1"
+            }
+          ],
+          "relationship": "equal-to",
+          "targets": [
+            {
+              "type": "control",
+              "id-ref": "CMP-05"
+            }
+          ],
+          "uuid": "63ace858-becb-4b99-b32d-b2fd5626319f",
+          "remarks": "Availability Zone\r\nConfiguration — PASS"
+        },
+        {
+          "sources": [
+            {
+              "type": "control",
+              "id-ref": "dp-1"
+            }
+          ],
+          "relationship": "equal-to",
+          "targets": [
+            {
+              "type": "control",
+              "id-ref": "STR-06"
+            }
+          ],
+          "uuid": "2d8e48ef-e157-4f6b-9803-c8d399f3c191",
+          "remarks": "Storage Data\r\nResidency — PASS"
+        },
+        {
+          "sources": [
+            {
+              "type": "control",
+              "id-ref": "dp-2"
+            }
+          ],
+          "relationship": "equal-to",
+          "targets": [
+            {
+              "type": "control",
+              "id-ref": "STR-01"
+            }
+          ],
+          "uuid": "659e06e4-0ca8-4d2e-9143-7ab38d21e448",
+          "remarks": "Volume Encryption\r\nat Rest — FAIL"
+        },
+        {
+          "sources": [
+            {
+              "type": "control",
+              "id-ref": "dp-3"
+            }
+          ],
+          "relationship": "equal-to",
+          "targets": [
+            {
+              "type": "control",
+              "id-ref": "IAM-10"
+            }
+          ],
+          "uuid": "8afff213-419b-4913-a3ad-e998f36ed040",
+          "remarks": "Endpoint TLS\r\nEnforcement — FAIL"
+        },
+        {
+          "sources": [
+            {
+              "type": "control",
+              "id-ref": "dp-3"
+            }
+          ],
+          "relationship": "equal-to",
+          "targets": [
+            {
+              "type": "control",
+              "id-ref": "NET-09"
+            }
+          ],
+          "uuid": "ff8de66f-edea-45fc-974b-ed3e1afd3208",
+          "remarks": "VPN Service &\r\nIPSec Configuration — FAIL"
+        },
+        {
+          "sources": [
+            {
+              "type": "control",
+              "id-ref": "dp-7"
+            }
+          ],
+          "relationship": "equal-to",
+          "targets": [
+            {
+              "type": "control",
+              "id-ref": "IMG-04"
+            }
+          ],
+          "uuid": "8d319516-23f5-4050-aabd-04bff276080e",
+          "remarks": "Image Data\r\nClassification Tagging — FAIL"
+        },
+        {
+          "sources": [
+            {
+              "type": "control",
+              "id-ref": "is-3"
+            }
+          ],
+          "relationship": "equal-to",
+          "targets": [
+            {
+              "type": "control",
+              "id-ref": "CMP-04"
+            }
+          ],
+          "uuid": "360dfb87-4da5-4851-9472-5adb8980b90e",
+          "remarks": "Hypervisor\r\nSecurity Posture — PASS"
+        },
+        {
+          "sources": [
+            {
+              "type": "control",
+              "id-ref": "is-3"
+            }
+          ],
+          "relationship": "equal-to",
+          "targets": [
+            {
+              "type": "control",
+              "id-ref": "IAM-05"
+            }
+          ],
+          "uuid": "f3297159-0260-4923-aace-db125466c79b",
+          "remarks": "Privileged / Admin\r\nAccount Enumeration — PASS"
+        },
+        {
+          "sources": [
+            {
+              "type": "control",
+              "id-ref": "is-3"
+            }
+          ],
+          "relationship": "equal-to",
+          "targets": [
+            {
+              "type": "control",
+              "id-ref": "IAM-06"
+            }
+          ],
+          "uuid": "734beaa2-5bf3-45f3-8e0f-65ddb01314a3",
+          "remarks": "Default & Service\r\nAccount Hardening — FAIL"
+        },
+        {
+          "sources": [
+            {
+              "type": "control",
+              "id-ref": "is-5"
+            }
+          ],
+          "relationship": "equal-to",
+          "targets": [
+            {
+              "type": "control",
+              "id-ref": "CMP-04"
+            }
+          ],
+          "uuid": "b351df12-b567-4666-929e-b5f3d912a35b",
+          "remarks": "Hypervisor\r\nSecurity Posture — PASS"
+        },
+        {
+          "sources": [
+            {
+              "type": "control",
+              "id-ref": "is-9"
+            }
+          ],
+          "relationship": "equal-to",
+          "targets": [
+            {
+              "type": "control",
+              "id-ref": "IMG-03"
+            }
+          ],
+          "uuid": "13958d7f-0856-4db8-a989-07c008b633b9",
+          "remarks": "Stale / Outdated\r\nImage Detection — PASS"
+        },
+        {
+          "sources": [
+            {
+              "type": "control",
+              "id-ref": "lm-10"
+            }
+          ],
+          "relationship": "equal-to",
+          "targets": [
+            {
+              "type": "control",
+              "id-ref": "NET-11"
+            }
+          ],
+          "uuid": "f90245ec-de4d-4949-8a51-4f5d589d26fb",
+          "remarks": "Network Agent\r\nHealth & Availability — PASS"
+        },
+        {
+          "sources": [
+            {
+              "type": "control",
+              "id-ref": "lm-11"
+            }
+          ],
+          "relationship": "equal-to",
+          "targets": [
+            {
+              "type": "control",
+              "id-ref": "CMP-03"
+            }
+          ],
+          "uuid": "8255c7b4-b834-432b-b6e9-b7b6117284c0",
+          "remarks": "Compute Service\r\nHealth — PASS"
+        },
+        {
+          "sources": [
+            {
+              "type": "control",
+              "id-ref": "lm-11"
+            }
+          ],
+          "relationship": "equal-to",
+          "targets": [
+            {
+              "type": "control",
+              "id-ref": "CMP-05"
+            }
+          ],
+          "uuid": "acbbb881-7903-4ba1-8c37-f74b03b7cc52",
+          "remarks": "Availability Zone\r\nConfiguration — PASS"
+        },
+        {
+          "sources": [
+            {
+              "type": "control",
+              "id-ref": "lm-11"
+            }
+          ],
+          "relationship": "equal-to",
+          "targets": [
+            {
+              "type": "control",
+              "id-ref": "NET-11"
+            }
+          ],
+          "uuid": "0a37fcc6-4dbd-46b7-a3f2-5551ad83cd45",
+          "remarks": "Network Agent\r\nHealth & Availability — PASS"
+        },
+        {
+          "sources": [
+            {
+              "type": "control",
+              "id-ref": "ns-1"
+            }
+          ],
+          "relationship": "equal-to",
+          "targets": [
+            {
+              "type": "control",
+              "id-ref": "NET-04"
+            }
+          ],
+          "uuid": "1da56274-9d04-4567-9311-2ff6617da58b",
+          "remarks": "Network\r\nSegmentation & Isolation — PASS"
+        },
+        {
+          "sources": [
+            {
+              "type": "control",
+              "id-ref": "ns-1"
+            }
+          ],
+          "relationship": "equal-to",
+          "targets": [
+            {
+              "type": "control",
+              "id-ref": "NET-05"
+            }
+          ],
+          "uuid": "773f3cd6-e9b9-40a4-a42b-b42d95e2cf21",
+          "remarks": "Subnet & DHCP\r\nConfiguration — PASS"
+        },
+        {
+          "sources": [
+            {
+              "type": "control",
+              "id-ref": "ns-2"
+            }
+          ],
+          "relationship": "equal-to",
+          "targets": [
+            {
+              "type": "control",
+              "id-ref": "IAM-09"
+            }
+          ],
+          "uuid": "1a11dd4f-d63b-4733-bef9-3dc478002b96",
+          "remarks": "Service Catalog\r\nExposure Control — PASS"
+        },
+        {
+          "sources": [
+            {
+              "type": "control",
+              "id-ref": "ns-2"
+            }
+          ],
+          "relationship": "equal-to",
+          "targets": [
+            {
+              "type": "control",
+              "id-ref": "IMG-02"
+            }
+          ],
+          "uuid": "d97141c8-8697-4121-88bc-020c554acf07",
+          "remarks": "Public Image\r\nExposure Review — FAIL"
+        },
+        {
+          "sources": [
+            {
+              "type": "control",
+              "id-ref": "ns-2"
+            }
+          ],
+          "relationship": "equal-to",
+          "targets": [
+            {
+              "type": "control",
+              "id-ref": "NET-03"
+            }
+          ],
+          "uuid": "63ba6152-bb61-4673-9e3d-fe0ba4b99152",
+          "remarks": "Floating IP\r\nAssociation & Exposure — PASS"
+        },
+        {
+          "sources": [
+            {
+              "type": "control",
+              "id-ref": "ns-2"
+            }
+          ],
+          "relationship": "equal-to",
+          "targets": [
+            {
+              "type": "control",
+              "id-ref": "NET-06"
+            }
+          ],
+          "uuid": "0711afd3-7665-4fe8-a177-71d0f83d5d8f",
+          "remarks": "Router & External\r\nGateway Review — PASS"
+        },
+        {
+          "sources": [
+            {
+              "type": "control",
+              "id-ref": "ns-2"
+            }
+          ],
+          "relationship": "equal-to",
+          "targets": [
+            {
+              "type": "control",
+              "id-ref": "NET-07"
+            }
+          ],
+          "uuid": "5165041e-77fa-4718-a3fb-833ff442e146",
+          "remarks": "RBAC Cross-Tenant\r\nAccess Policies — PASS"
+        },
+        {
+          "sources": [
+            {
+              "type": "control",
+              "id-ref": "ns-3"
+            }
+          ],
+          "relationship": "equal-to",
+          "targets": [
+            {
+              "type": "control",
+              "id-ref": "CMP-01"
+            }
+          ],
+          "uuid": "d2f74254-ff24-4147-a9f2-ed88df88f53c",
+          "remarks": "Instance Security\r\nGroup Association — FAIL"
+        },
+        {
+          "sources": [
+            {
+              "type": "control",
+              "id-ref": "ns-3"
+            }
+          ],
+          "relationship": "equal-to",
+          "targets": [
+            {
+              "type": "control",
+              "id-ref": "NET-01"
+            }
+          ],
+          "uuid": "33b6c395-75c3-4c8a-956e-38461368658f",
+          "remarks": "Security Group\r\nRule Review — PASS"
+        },
+        {
+          "sources": [
+            {
+              "type": "control",
+              "id-ref": "ns-4"
+            }
+          ],
+          "relationship": "equal-to",
+          "targets": [
+            {
+              "type": "control",
+              "id-ref": "NET-04"
+            }
+          ],
+          "uuid": "9a0d83af-b1a1-4a3d-b639-5ad4c8e1d9ab",
+          "remarks": "Network\r\nSegmentation & Isolation — PASS"
+        },
+        {
+          "sources": [
+            {
+              "type": "control",
+              "id-ref": "ns-5"
+            }
+          ],
+          "relationship": "equal-to",
+          "targets": [
+            {
+              "type": "control",
+              "id-ref": "CMP-01"
+            }
+          ],
+          "uuid": "ad1b2414-7ce8-4fb8-afaa-37a9455e6c98",
+          "remarks": "Instance Security\r\nGroup Association — FAIL"
+        },
+        {
+          "sources": [
+            {
+              "type": "control",
+              "id-ref": "ns-5"
+            }
+          ],
+          "relationship": "equal-to",
+          "targets": [
+            {
+              "type": "control",
+              "id-ref": "NET-01"
+            }
+          ],
+          "uuid": "ec9ec22a-6956-429d-a2df-9dd8c4635c96",
+          "remarks": "Security Group\r\nRule Review — PASS"
+        },
+        {
+          "sources": [
+            {
+              "type": "control",
+              "id-ref": "ns-5"
+            }
+          ],
+          "relationship": "equal-to",
+          "targets": [
+            {
+              "type": "control",
+              "id-ref": "NET-08"
+            }
+          ],
+          "uuid": "d712cb6f-eacc-450a-9c9e-353816cd94aa",
+          "remarks": "FWaaS Firewall\r\nGroup & Rule Audit — FAIL"
+        },
+        {
+          "sources": [
+            {
+              "type": "control",
+              "id-ref": "ns-6"
+            }
+          ],
+          "relationship": "equal-to",
+          "targets": [
+            {
+              "type": "control",
+              "id-ref": "IAM-10"
+            }
+          ],
+          "uuid": "fae6144d-9d9e-444b-bab6-d42cb06e792e",
+          "remarks": "Endpoint TLS\r\nEnforcement — FAIL"
+        },
+        {
+          "sources": [
+            {
+              "type": "control",
+              "id-ref": "ns-10"
+            }
+          ],
+          "relationship": "equal-to",
+          "targets": [
+            {
+              "type": "control",
+              "id-ref": "NET-03"
+            }
+          ],
+          "uuid": "2df18734-408c-4c7d-8058-3346c729ff6c",
+          "remarks": "Floating IP\r\nAssociation & Exposure — PASS"
+        },
+        {
+          "sources": [
+            {
+              "type": "control",
+              "id-ref": "ns-10"
+            }
+          ],
+          "relationship": "equal-to",
+          "targets": [
+            {
+              "type": "control",
+              "id-ref": "NET-06"
+            }
+          ],
+          "uuid": "d82c9056-c02d-4602-b535-72edf0bcdb2f",
+          "remarks": "Router & External\r\nGateway Review — PASS"
+        },
+        {
+          "sources": [
+            {
+              "type": "control",
+              "id-ref": "ns-10"
+            }
+          ],
+          "relationship": "equal-to",
+          "targets": [
+            {
+              "type": "control",
+              "id-ref": "NET-09"
+            }
+          ],
+          "uuid": "5077e2c5-f4cf-443c-b2e6-ef9f04d73346",
+          "remarks": "VPN Service &\r\nIPSec Configuration — FAIL"
+        },
+        {
+          "sources": [
+            {
+              "type": "control",
+              "id-ref": "ns-11"
+            }
+          ],
+          "relationship": "equal-to",
+          "targets": [
+            {
+              "type": "control",
+              "id-ref": "NET-08"
+            }
+          ],
+          "uuid": "d8988c07-ce40-4cc9-8ac2-6317a91690c7",
+          "remarks": "FWaaS Firewall\r\nGroup & Rule Audit — FAIL"
+        },
+        {
+          "sources": [
+            {
+              "type": "control",
+              "id-ref": "sc-7"
+            }
+          ],
+          "relationship": "equal-to",
+          "targets": [
+            {
+              "type": "control",
+              "id-ref": "IMG-01"
+            }
+          ],
+          "uuid": "22266b89-54a0-42dc-a61b-e5791b4b9c68",
+          "remarks": "Image Integrity\r\n(Checksum / Signature) — FAIL"
+        },
+        {
+          "sources": [
+            {
+              "type": "control",
+              "id-ref": "sc-7"
+            }
+          ],
+          "relationship": "equal-to",
+          "targets": [
+            {
+              "type": "control",
+              "id-ref": "IMG-05"
+            }
+          ],
+          "uuid": "eb2f6624-da6f-42c7-bae7-533e36c3a47d",
+          "remarks": "Image Provenance &\r\nMetadata — PASS"
+        },
+        {
+          "sources": [
+            {
+              "type": "control",
+              "id-ref": "sc-8"
+            }
+          ],
+          "relationship": "equal-to",
+          "targets": [
+            {
+              "type": "control",
+              "id-ref": "IMG-01"
+            }
+          ],
+          "uuid": "f4a7567e-cbac-436b-ade9-123d867fa50e",
+          "remarks": "Image Integrity\r\n(Checksum / Signature) — FAIL"
+        },
+        {
+          "sources": [
+            {
+              "type": "control",
+              "id-ref": "sc-8"
+            }
+          ],
+          "relationship": "equal-to",
+          "targets": [
+            {
+              "type": "control",
+              "id-ref": "IMG-05"
+            }
+          ],
+          "uuid": "24077ec9-65b0-4b9a-b064-d3f07f75412f",
+          "remarks": "Image Provenance &\r\nMetadata — PASS"
+        }
+      ],
+      "uuid": "3238f82c-73dc-4380-b9c4-587c67c08a93",
+      "target-resource": {
+        "href": "#019d6b6f-36c6-70b7-9a63-d64086f54999"
+      },
+      "source-resource": {
+        "href": "#019d6b52-50fc-7963-bc33-d057ed0cc9dd"
+      }
+    }
+  }
+}
